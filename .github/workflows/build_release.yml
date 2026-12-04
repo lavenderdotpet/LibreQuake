@@ -105,7 +105,7 @@ jobs:
       run: SDL_AUDIODRIVER=dummy LIBGL_ALWAYS_SOFTWARE=1 GALLIUM_DRIVER=llvmpipe xvfb-run python build.py --compile_ls
 
     - name: Upload levelshots-artifact
-      uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
       with:
         name: levelshots-artifact
         path: lq1/levelshots/*.jpg
@@ -133,6 +133,11 @@ jobs:
         pattern: maps-artifact-*
         path: lq1/maps/
         merge-multiple: true
+    - name: Download levelshots-artifact
+      uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c
+      with:
+        name: levelshots-artifact
+        path: lq1/levelshots/
     # Assemble the releases from the artifacts
     - name: Install dependencies
       run: bash -x .github/scripts/install_deps.sh
