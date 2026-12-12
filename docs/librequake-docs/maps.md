@@ -50,9 +50,9 @@ lq_e4m7 [Claimed](https://github.com/lavenderdotpet/LibreQuake/issues/207) - Ada
 lq_e4m8 [Map Needed](https://github.com/lavenderdotpet/LibreQuake/issues/208)  
   
 ## Misc  
-start - [@lavenderdotpet](https://github.com/lavenderdotpet), [@Zungrysoft](https://github.com/Zungrysoft) (temp map)  
-start_e0 - [@RandomBrushes](https://github.com/RandomBrushes), [@lavenderdotpet](https://github.com/lavenderdotpet)  
-end "At the End of Time" - [@kia100](https://github.com/kia100)  
+lq_start "The Arrival" - [@RandomBrushes](https://github.com/RandomBrushes), [@lavenderdotpet](https://github.com/lavenderdotpet)
+start_e0 "Tainted Tech Threshold" - [@RandomBrushes](https://github.com/RandomBrushes), [@lavenderdotpet](https://github.com/lavenderdotpet)  
+lq_end "At the End of Time" - [@kia100](https://github.com/kia100)  
   
 ## Deathmatch  
 lqdm1 "Solstice" - [@Zungrysoft](https://github.com/Zungrysoft)  
