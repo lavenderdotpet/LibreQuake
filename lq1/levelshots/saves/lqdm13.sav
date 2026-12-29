@@ -1,0 +1,1484 @@
+5
+Death_Provides_No_Retukills:__0/__0____
+4097.000000
+100.000000
+0.000000
+25.000000
+0.000000
+0.000000
+0.000000
+1.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0
+lqdm13
+1.000000
+m
+mmnmmommommnonmmonqnmmo
+abcdefghijklmnopqrstuvwxyzyxwvutsrqponmlkjihgfedcba
+mmmmmaaaaammmmmaaaaaabcdefgabcdefg
+mamamamamama
+jklmnopqrstuvwxyzyxwvutsrqponmlkj
+nmonqnmomnmomomno
+mmmaaaabcdefgmmmmaaaammmaamm
+mmmaaammmaaammmabcdefaaaammmmabcdefmmmaaaa
+aaaaaaaazzzzzzzz
+mmamammmmammamamaaamammma
+abcdefghijklmnopqrrqponmlkjihgfedcba
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+a
+{
+"self" "1"
+"other" "0"
+"world" "0"
+"time" "1.000000"
+"frametime" "0.056134"
+"force_retouch" "0.000000"
+"mapname" "lqdm13"
+"deathmatch" "0.000000"
+"coop" "0.000000"
+"teamplay" "0.000000"
+"serverflags" "0.000000"
+"total_secrets" "0.000000"
+"total_monsters" "0.000000"
+"found_secrets" "0.000000"
+"killed_monsters" "0.000000"
+"parm1" "4097.000000"
+"parm2" "100.000000"
+"parm3" "0.000000"
+"parm4" "25.000000"
+"parm5" "0.000000"
+"parm6" "0.000000"
+"parm7" "0.000000"
+"parm8" "1.000000"
+"parm9" "0.000000"
+"parm10" "0.000000"
+"parm11" "0.000000"
+"parm12" "0.000000"
+"parm13" "0.000000"
+"parm14" "0.000000"
+"parm15" "0.000000"
+"parm16" "0.000000"
+"trace_allsolid" "0.000000"
+"trace_startsolid" "0.000000"
+"trace_fraction" "0.000000"
+"trace_plane_dist" "0.000000"
+"trace_ent" "0"
+"trace_inopen" "0.000000"
+"trace_inwater" "0.000000"
+"msg_entity" "0"
+"movedist" "0.000000"
+"gameover" "0.000000"
+"string_null" ""
+"newmis" "0"
+"activator" "1"
+"damage_attacker" "0"
+"damage_inflictor" "0"
+"framecount" "1325.000000"
+"skill" "0.000000"
+"timelimit" "0.600000"
+"fraglimit" "0.000000"
+"enemy_vis" "0.000000"
+"enemy_infront" "0.000000"
+"enemy_range" "0.000000"
+"enemy_yaw" "0.000000"
+"sight_entity" "0"
+"sight_entity_time" "0.000000"
+"cameras_in_world" "0.000000"
+"clients_at_camera" "0.000000"
+"time_between_cameras" "0.000000"
+"multi_ent" "0"
+"multi_damage" "0.000000"
+"lastspawn" "0"
+"bodyqueue_head" "2"
+"modelindex_eyes" "28.000000"
+"modelindex_player" "27.000000"
+"nextmap" ""
+"intermission_running" "0.000000"
+"intermission_exittime" "0.000000"
+"intermission_levels[0].map_name" "maps/lq_e0m7.bsp"
+"intermission_levels[0].cd_track" "2.000000"
+"intermission_levels[0].epilogue_text" "
+As the ethereal essence of your very
+being drifts through time and space,
+you experience relentless calm and
+serene determination. You embrace the
+liminal, formless nature of your
+existence within the amorphous expanse
+between realities.
+
+Suspended between the veils of life
+and death, among the realm of celestial
+dissolution, you wait to be called upon
+again. To regain your corporeal form
+and step into the crucible of fate.
+To finish your task and keep at bay the
+onslaught of cosmic horrors.
+"
+"intermission_levels[0].freeware_text" ""
+"intermission_levels[1].map_name" "maps/lq_e1m7.bsp"
+"intermission_levels[1].cd_track" "2.000000"
+"intermission_levels[1].epilogue_text" "Congratulations! You have beaten Episode 1 of LibreQuake!"
+"intermission_levels[1].freeware_text" "Congratulations! You have beaten Episode 1 of LibreQuake!"
+"intermission_levels[2].map_name" "maps/lq_e2m6.bsp"
+"intermission_levels[2].cd_track" "2.000000"
+"intermission_levels[2].epilogue_text" "Congratulations! You have beaten Episode 2 of LibreQuake!"
+"intermission_levels[2].freeware_text" ""
+"intermission_levels[3].map_name" "maps/lq_e3m6.bsp"
+"intermission_levels[3].cd_track" "2.000000"
+"intermission_levels[3].epilogue_text" "Congratulations! You have beaten Episode 3 of LibreQuake!"
+"intermission_levels[3].freeware_text" ""
+"intermission_levels[4].map_name" "maps/lq_e4m7.bsp"
+"intermission_levels[4].cd_track" "2.000000"
+"intermission_levels[4].epilogue_text" "Congratulations! You have beaten Episode 4 of LibreQuake!"
+"intermission_levels[4].freeware_text" ""
+"s" "0"
+"le1" "0"
+"le2" "0"
+"lightning_end" "0.000000"
+"hknight_type" "0.000000"
+"shub" "0"
+}
+{ // #0
+"modelindex" "1.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "worldspawn"
+"model" "maps/lqdm13.bsp"
+"message" "Death Provides No Return"
+"wad" "../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_utility.wad"
+"worldtype" "1.000000"
+}
+{ // #1
+"modelindex" "27.000000"
+"absmin" "-1415.925415 -849.137817 1902.675415"
+"absmax" "-1381.925415 -815.137817 1960.675415"
+"movetype" "8.000000"
+"solid" "3.000000"
+"origin" "-1398.925415 -832.137817 1927.675415"
+"oldorigin" "-384.000000 1088.000000 152.031250"
+"angles" "-15.399170 17.819824 0.000000"
+"classname" "player"
+"model" "progs/player.mdl"
+"frame" "12.000000"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"think" "player_stand1"
+"nextthink" "1.100000"
+"health" "100.000000"
+"weapon" "1.000000"
+"weaponmodel" "progs/v_shot.mdl"
+"currentammo" "25.000000"
+"ammo_shells" "25.000000"
+"items" "4353.000000"
+"takedamage" "2.000000"
+"view_ofs" "0.000000 0.000000 22.000000"
+"v_angle" "46.197510 17.819824 0.000000"
+"netname" "lavender.pet"
+"flags" "4616.000000"
+"colormap" "1.000000"
+"team" "11.000000"
+"max_health" "100.000000"
+"watertype" "-1.000000"
+"th_pain" "player_pain"
+"th_die" "PlayerDie"
+"walkframe" "1.000000"
+"attack_finished" "1.000000"
+"air_finished" "13.000000"
+"dmg" "2.000000"
+}
+{ // #2
+"classname" "bodyqueue"
+"owner" "3"
+}
+{ // #3
+"classname" "bodyqueue"
+"owner" "4"
+}
+{ // #4
+"classname" "bodyqueue"
+"owner" "5"
+}
+{ // #5
+"classname" "bodyqueue"
+"owner" "2"
+}
+{ // #6
+"modelindex" "2.000000"
+"absmin" "55.000000 -257.000000 207.000000"
+"absmax" "73.000000 177.000000 289.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "door"
+"model" "*1"
+"mins" "56.000000 -256.000000 208.000000"
+"maxs" "72.000000 176.000000 288.000000"
+"size" "16.000000 432.000000 80.000000"
+"touch" "door_touch"
+"use" "door_use"
+"think" "LinkDoors"
+"blocked" "door_blocked"
+"nextthink" "0.100000"
+"targetname" "slider1"
+"movedir" "-0.000000 -0.000000 1.000000"
+"sounds" "1.000000"
+"noise1" "doors/drclos4.wav"
+"noise2" "doors/doormv1.wav"
+"noise3" "doors/runetry.wav"
+"speed" "50.000000"
+"wait" "3.500000"
+"noise4" "doors/runeuse.wav"
+"dmg" "2.000000"
+"lip" "24.000000"
+"state" "1.000000"
+"pos2" "-0.000002 0.000000 56.000000"
+}
+{ // #7
+"absmin" "-1921.000000 -1921.000000 -513.000000"
+"absmax" "1921.000000 1921.000000 1921.000000"
+"solid" "1.000000"
+"classname" "trigger_once"
+"mins" "-1920.000000 -1920.000000 -512.000000"
+"maxs" "1920.000000 1920.000000 1920.000000"
+"size" "3840.000000 3840.000000 2432.000000"
+"use" "multi_use"
+"think" "SUB_Remove"
+"nextthink" "1.100000"
+"enemy" "1"
+"target" "timers"
+"wait" "-1.000000"
+"delay" "2.000000"
+}
+{ // #8
+"origin" "-0.000000 -232.000000 280.000000"
+"classname" "trigger_relay"
+"use" "SUB_UseTargets"
+"target" "slider1"
+"targetname" "slider1"
+"delay" "10.000000"
+}
+{ // #9
+"origin" "-48.000000 -232.000000 280.000000"
+"classname" "trigger_relay"
+"use" "SUB_UseTargets"
+"target" "slider1"
+"targetname" "timers"
+}
+{ // #10
+"modelindex" "4.000000"
+"absmin" "-81.000000 -233.000000 399.000000"
+"absmax" "289.000000 -215.000000 481.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "door"
+"model" "*3"
+"mins" "-80.000000 -232.000000 400.000000"
+"maxs" "288.000000 -216.000000 480.000000"
+"size" "368.000000 16.000000 80.000000"
+"touch" "door_touch"
+"use" "door_use"
+"think" "LinkDoors"
+"blocked" "door_blocked"
+"nextthink" "0.100000"
+"targetname" "slider1"
+"movedir" "-0.000000 -0.000000 1.000000"
+"sounds" "1.000000"
+"noise1" "doors/drclos4.wav"
+"noise2" "doors/doormv1.wav"
+"noise3" "doors/runetry.wav"
+"speed" "50.000000"
+"wait" "3.500000"
+"noise4" "doors/runeuse.wav"
+"dmg" "2.000000"
+"lip" "24.000000"
+"state" "1.000000"
+"pos2" "-0.000002 0.000000 55.999985"
+}
+{ // #11
+"absmin" "63.000000 -497.000000 -1.000000"
+"absmax" "97.000000 -463.000000 17.000000"
+"solid" "1.000000"
+"classname" "trigger_push"
+"mins" "64.000000 -496.000000 0.000000"
+"maxs" "96.000000 -464.000000 16.000000"
+"size" "32.000000 32.000000 16.000000"
+"touch" "trigger_push_touch"
+"movedir" "0.121869 0.000000 0.992546"
+"speed" "85.000000"
+}
+{ // #12
+"modelindex" "7.000000"
+"absmin" "799.000000 -257.000000 239.000000"
+"absmax" "865.000000 -191.000000 257.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "func_wall"
+"model" "*6"
+"mins" "800.000000 -256.000000 240.000000"
+"maxs" "864.000000 -192.000000 256.000000"
+"size" "64.000000 64.000000 16.000000"
+"use" "func_wall_use"
+}
+{ // #13
+"absmin" "815.000000 -249.000000 239.000000"
+"absmax" "849.000000 -199.000000 273.000000"
+"solid" "1.000000"
+"classname" "trigger_push"
+"mins" "816.000000 -248.000000 240.000000"
+"maxs" "848.000000 -200.000000 272.000000"
+"size" "32.000000 48.000000 32.000000"
+"touch" "trigger_push_touch"
+"movedir" "-0.573576 -0.000000 0.819152"
+"speed" "115.000000"
+}
+{ // #14
+"absmin" "-1921.000000 -1921.000000 -1313.000000"
+"absmax" "1921.000000 1921.000000 -1279.000000"
+"solid" "1.000000"
+"classname" "trigger_hurt"
+"mins" "-1920.000000 -1920.000000 -1312.000000"
+"maxs" "1920.000000 1920.000000 -1280.000000"
+"size" "3840.000000 3840.000000 32.000000"
+"touch" "hurt_touch"
+"dmg" "666002.000000"
+}
+{ // #15
+"absmin" "-113.000000 -1497.000000 -49.000000"
+"absmax" "-79.000000 -1463.000000 49.000000"
+"solid" "1.000000"
+"classname" "trigger_teleport"
+"mins" "-112.000000 -1496.000000 -48.000000"
+"maxs" "-80.000000 -1464.000000 48.000000"
+"size" "32.000000 32.000000 96.000000"
+"touch" "teleport_touch"
+"use" "teleport_use"
+"target" "tp1"
+}
+{ // #16
+"modelindex" "53.000000"
+"absmin" "959.000000 -273.000000 239.000000"
+"absmax" "993.000000 -239.000000 297.000000"
+"origin" "960.000000 -272.000000 240.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #17
+"modelindex" "53.000000"
+"absmin" "959.000000 -209.000000 239.000000"
+"absmax" "993.000000 -175.000000 297.000000"
+"origin" "960.000000 -208.000000 240.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #18
+"modelindex" "54.000000"
+"absmin" "-353.000000 -241.000000 575.000000"
+"absmax" "-319.000000 -207.000000 633.000000"
+"origin" "-336.000000 -224.000000 600.000000"
+"classname" "item_artifact_super_damage"
+"model" "progs/quaddama.mdl"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "powerup_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"items" "4194304.000000"
+"netname" "the Crusher Sigil"
+"noise" "items/damage.wav"
+}
+{ // #19
+"modelindex" "55.000000"
+"absmin" "-329.000000 -105.000000 575.000000"
+"absmax" "-295.000000 -71.000000 633.000000"
+"origin" "-328.000000 -104.000000 576.000000"
+"classname" "item_rockets"
+"model" "maps/b_rock0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "3.000000"
+"netname" "rockets"
+"aflag" "5.000000"
+}
+{ // #20
+"modelindex" "56.000000"
+"absmin" "-369.000000 -113.000000 575.000000"
+"absmax" "-335.000000 -79.000000 633.000000"
+"origin" "-368.000000 -112.000000 576.000000"
+"classname" "item_spikes"
+"model" "maps/b_nail0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "2.000000"
+"netname" "nails"
+"aflag" "25.000000"
+}
+{ // #21
+"modelindex" "53.000000"
+"absmin" "463.000000 -561.000000 191.000000"
+"absmax" "497.000000 -527.000000 249.000000"
+"origin" "464.000000 -560.000000 192.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #22
+"modelindex" "53.000000"
+"absmin" "463.000000 -513.000000 191.000000"
+"absmax" "497.000000 -479.000000 249.000000"
+"origin" "464.000000 -512.000000 192.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #23
+"modelindex" "57.000000"
+"absmin" "-113.000000 -1361.000000 -65.000000"
+"absmax" "-79.000000 -1327.000000 -7.000000"
+"origin" "-112.000000 -1360.000000 -64.000000"
+"classname" "item_health"
+"model" "maps/b_bh100.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"spawnflags" "2.000000"
+"noise" "items/r_item2.wav"
+"healamount" "100.000000"
+"healtype" "2.000000"
+}
+{ // #24
+"modelindex" "58.000000"
+"absmin" "-113.000000 -1601.000000 383.000000"
+"absmax" "-79.000000 -1567.000000 441.000000"
+"origin" "-96.000000 -1584.000000 384.000000"
+"classname" "weapon_lightning"
+"model" "progs/g_light.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "64.000000"
+"netname" "Lightning Gun"
+}
+{ // #25
+"absmin" "-337.000000 79.000000 -1.000000"
+"absmax" "-303.000000 113.000000 33.000000"
+"solid" "1.000000"
+"classname" "trigger_push"
+"mins" "-336.000000 80.000000 0.000000"
+"maxs" "-304.000000 112.000000 32.000000"
+"size" "32.000000 32.000000 32.000000"
+"touch" "trigger_push_touch"
+"movedir" "-0.000000 0.642788 0.766044"
+"speed" "94.000000"
+}
+{ // #26
+"modelindex" "13.000000"
+"absmin" "-353.000000 63.000000 -1.000000"
+"absmax" "-287.000000 129.000000 17.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "func_wall"
+"model" "*12"
+"mins" "-352.000000 64.000000 0.000000"
+"maxs" "-288.000000 128.000000 16.000000"
+"size" "64.000000 64.000000 16.000000"
+"use" "func_wall_use"
+}
+{ // #27
+"absmin" "-33.000000 1183.000000 127.000000"
+"absmax" "1.000000 1217.000000 145.000000"
+"solid" "1.000000"
+"classname" "trigger_push"
+"mins" "-32.000000 1184.000000 128.000000"
+"maxs" "0.000000 1216.000000 144.000000"
+"size" "32.000000 32.000000 16.000000"
+"touch" "trigger_push_touch"
+"movedir" "0.173648 0.000000 0.984808"
+"speed" "62.000000"
+}
+{ // #28
+"absmin" "95.000000 975.000000 319.000000"
+"absmax" "129.000000 1009.000000 353.000000"
+"solid" "1.000000"
+"classname" "trigger_push"
+"mins" "96.000000 976.000000 320.000000"
+"maxs" "128.000000 1008.000000 352.000000"
+"size" "32.000000 32.000000 32.000000"
+"touch" "trigger_push_touch"
+"movedir" "0.000000 -0.819152 0.573576"
+"speed" "88.000000"
+}
+{ // #29
+"modelindex" "17.000000"
+"absmin" "79.000000 959.000000 319.000000"
+"absmax" "145.000000 1025.000000 337.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "func_wall"
+"model" "*16"
+"mins" "80.000000 960.000000 320.000000"
+"maxs" "144.000000 1024.000000 336.000000"
+"size" "64.000000 64.000000 16.000000"
+"use" "func_wall_use"
+}
+{ // #30
+"origin" "160.000000 1232.000000 355.000000"
+"classname" "info_teleport_destination"
+"targetname" "tp1"
+"mangle" "0.000000 255.000000 0.000000"
+}
+{ // #31
+"modelindex" "59.000000"
+"absmin" "655.000000 -529.000000 383.000000"
+"absmax" "689.000000 -495.000000 441.000000"
+"origin" "672.000000 -512.000000 384.000000"
+"classname" "weapon_grenadelauncher"
+"model" "progs/g_rock.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "16.000000"
+"netname" "Grenade Launcher"
+}
+{ // #32
+"modelindex" "60.000000"
+"absmin" "191.000000 -225.000000 191.000000"
+"absmax" "225.000000 -191.000000 249.000000"
+"origin" "208.000000 -208.000000 192.000000"
+"classname" "weapon_supernailgun"
+"model" "progs/g_nail2.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "8.000000"
+"netname" "Super Nailgun"
+}
+{ // #33
+"modelindex" "61.000000"
+"absmin" "-321.000000 1087.000000 127.000000"
+"absmax" "-287.000000 1121.000000 185.000000"
+"origin" "-304.000000 1104.000000 128.000000"
+"classname" "weapon_rocketlauncher"
+"model" "progs/g_rock2.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "32.000000"
+"netname" "Rocket Launcher"
+}
+{ // #34
+"modelindex" "60.000000"
+"absmin" "-465.000000 -273.000000 -1.000000"
+"absmax" "-431.000000 -239.000000 57.000000"
+"origin" "-448.000000 -256.000000 -0.000000"
+"classname" "weapon_supernailgun"
+"model" "progs/g_nail2.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "8.000000"
+"netname" "Super Nailgun"
+}
+{ // #35
+"modelindex" "62.000000"
+"absmin" "-1.000000 1071.000000 127.000000"
+"absmax" "33.000000 1105.000000 185.000000"
+"origin" "16.000000 1088.000000 128.000000"
+"classname" "item_armor1"
+"model" "progs/armor.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "armor_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+}
+{ // #36
+"origin" "112.000000 1136.000000 152.000000"
+"angles" "0.000000 270.000000 0.000000"
+"classname" "info_player_deathmatch"
+}
+{ // #37
+"origin" "224.000000 -544.000000 216.000000"
+"angles" "0.000000 90.000000 0.000000"
+"classname" "info_player_deathmatch"
+}
+{ // #38
+"origin" "512.000000 64.000000 408.000000"
+"angles" "0.000000 180.000000 0.000000"
+"classname" "info_player_deathmatch"
+}
+{ // #39
+"origin" "512.000000 -512.000000 408.000000"
+"angles" "0.000000 180.000000 0.000000"
+"classname" "info_player_deathmatch"
+}
+{ // #40
+"modelindex" "63.000000"
+"absmin" "655.000000 47.000000 383.000000"
+"absmax" "689.000000 81.000000 441.000000"
+"origin" "672.000000 64.000000 384.000000"
+"classname" "weapon_supershotgun"
+"model" "progs/g_shot.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "2.000000"
+"netname" "Double-Barreled Shotgun"
+}
+{ // #41
+"origin" "-352.000000 -128.000000 408.000000"
+"classname" "info_player_deathmatch"
+}
+{ // #42
+"modelindex" "62.000000"
+"absmin" "111.000000 79.000000 191.000000"
+"absmax" "145.000000 113.000000 249.000000"
+"origin" "128.000000 96.000000 192.000000"
+"classname" "item_armor2"
+"model" "progs/armor.mdl"
+"skin" "1.000000"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "armor_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+}
+{ // #43
+"modelindex" "62.000000"
+"absmin" "111.000000 -321.000000 383.000000"
+"absmax" "145.000000 -287.000000 441.000000"
+"origin" "128.000000 -304.000000 384.000000"
+"classname" "item_armorInv"
+"model" "progs/armor.mdl"
+"skin" "2.000000"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "armor_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"spawnflags" "2.000000"
+}
+{ // #44
+"modelindex" "61.000000"
+"absmin" "623.000000 -241.000000 191.000000"
+"absmax" "657.000000 -207.000000 249.000000"
+"origin" "640.000000 -224.000000 192.000000"
+"classname" "weapon_rocketlauncher"
+"model" "progs/g_rock2.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "32.000000"
+"netname" "Rocket Launcher"
+}
+{ // #45
+"absmin" "47.000000 815.000000 127.000000"
+"absmax" "81.000000 849.000000 161.000000"
+"solid" "1.000000"
+"classname" "trigger_push"
+"mins" "48.000000 816.000000 128.000000"
+"maxs" "80.000000 848.000000 160.000000"
+"size" "32.000000 32.000000 32.000000"
+"touch" "trigger_push_touch"
+"movedir" "0.000000 -0.838671 0.544639"
+"speed" "75.000000"
+}
+{ // #46
+"modelindex" "19.000000"
+"absmin" "31.000000 799.000000 127.000000"
+"absmax" "97.000000 865.000000 145.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "func_wall"
+"model" "*18"
+"mins" "32.000000 800.000000 128.000000"
+"maxs" "96.000000 864.000000 144.000000"
+"size" "64.000000 64.000000 16.000000"
+"use" "func_wall_use"
+}
+{ // #47
+"modelindex" "64.000000"
+"absmin" "-17.000000 1023.000000 319.000000"
+"absmax" "17.000000 1057.000000 377.000000"
+"origin" "-16.000000 1024.000000 320.000000"
+"classname" "item_health"
+"model" "maps/b_bh10.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"spawnflags" "1.000000"
+"noise" "items/r_item1.wav"
+"healamount" "15.000000"
+}
+{ // #48
+"modelindex" "64.000000"
+"absmin" "-17.000000 1071.000000 319.000000"
+"absmax" "17.000000 1105.000000 377.000000"
+"origin" "-16.000000 1072.000000 320.000000"
+"classname" "item_health"
+"model" "maps/b_bh10.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"spawnflags" "1.000000"
+"noise" "items/r_item1.wav"
+"healamount" "15.000000"
+}
+{ // #49
+"modelindex" "53.000000"
+"absmin" "-305.000000 -657.000000 159.000000"
+"absmax" "-271.000000 -623.000000 217.000000"
+"origin" "-304.000000 -656.000000 160.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #50
+"modelindex" "53.000000"
+"absmin" "-161.000000 -1617.000000 383.000000"
+"absmax" "-127.000000 -1583.000000 441.000000"
+"origin" "-160.000000 -1616.000000 384.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #51
+"modelindex" "53.000000"
+"absmin" "-65.000000 -1617.000000 383.000000"
+"absmax" "-31.000000 -1583.000000 441.000000"
+"origin" "-64.000000 -1616.000000 384.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #52
+"modelindex" "65.000000"
+"absmin" "-49.000000 -497.000000 -1.000000"
+"absmax" "-15.000000 -463.000000 57.000000"
+"origin" "-32.000000 -480.000000 24.000000"
+"classname" "item_artifact_invisibility"
+"model" "progs/invisibl.mdl"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "powerup_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"items" "524288.000000"
+"netname" "the Eye of Enigma"
+"noise" "items/inv1.wav"
+}
+{ // #53
+"modelindex" "66.000000"
+"absmin" "159.000000 79.000000 383.000000"
+"absmax" "193.000000 113.000000 441.000000"
+"origin" "160.000000 80.000000 384.000000"
+"classname" "item_cells"
+"model" "maps/b_batt0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "4.000000"
+"netname" "cells"
+"aflag" "6.000000"
+}
+{ // #54
+"modelindex" "66.000000"
+"absmin" "111.000000 -65.000000 383.000000"
+"absmax" "145.000000 -31.000000 441.000000"
+"origin" "112.000000 -64.000000 384.000000"
+"classname" "item_cells"
+"model" "maps/b_batt0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "4.000000"
+"netname" "cells"
+"aflag" "6.000000"
+}
+{ // #55
+"modelindex" "55.000000"
+"absmin" "175.000000 -657.000000 191.000000"
+"absmax" "209.000000 -623.000000 249.000000"
+"origin" "176.000000 -656.000000 192.000000"
+"classname" "item_rockets"
+"model" "maps/b_rock0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "3.000000"
+"netname" "rockets"
+"aflag" "5.000000"
+}
+{ // #56
+"modelindex" "66.000000"
+"absmin" "-113.000000 -609.000000 -1.000000"
+"absmax" "-79.000000 -575.000000 57.000000"
+"origin" "-112.000000 -608.000000 -0.000000"
+"classname" "item_cells"
+"model" "maps/b_batt0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "4.000000"
+"netname" "cells"
+"aflag" "6.000000"
+}
+{ // #57
+"modelindex" "66.000000"
+"absmin" "-241.000000 1103.000000 127.000000"
+"absmax" "-207.000000 1137.000000 185.000000"
+"origin" "-240.000000 1104.000000 128.000000"
+"classname" "item_cells"
+"model" "maps/b_batt0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "4.000000"
+"netname" "cells"
+"aflag" "6.000000"
+}
+{ // #58
+"modelindex" "57.000000"
+"absmin" "-673.000000 -129.000000 127.000000"
+"absmax" "-639.000000 -95.000000 185.000000"
+"origin" "-672.000000 -128.000000 128.000000"
+"classname" "item_health"
+"model" "maps/b_bh100.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"spawnflags" "2.000000"
+"noise" "items/r_item2.wav"
+"healamount" "100.000000"
+"healtype" "2.000000"
+}
+{ // #59
+"modelindex" "56.000000"
+"absmin" "-241.000000 -241.000000 383.000000"
+"absmax" "-207.000000 -207.000000 441.000000"
+"origin" "-240.000000 -240.000000 384.000000"
+"classname" "item_spikes"
+"model" "maps/b_nail0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "2.000000"
+"netname" "nails"
+"aflag" "25.000000"
+}
+{ // #60
+"modelindex" "56.000000"
+"absmin" "-209.000000 -305.000000 383.000000"
+"absmax" "-175.000000 -271.000000 441.000000"
+"origin" "-208.000000 -304.000000 384.000000"
+"classname" "item_spikes"
+"model" "maps/b_nail0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "2.000000"
+"netname" "nails"
+"aflag" "25.000000"
+}
+{ // #61
+"modelindex" "67.000000"
+"absmin" "-49.000000 -977.000000 -65.000000"
+"absmax" "-15.000000 -943.000000 -7.000000"
+"origin" "-48.000000 -976.000000 -64.000000"
+"classname" "item_shells"
+"model" "maps/b_shell0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "1.000000"
+"netname" "shells"
+"aflag" "20.000000"
+}
+{ // #62
+"modelindex" "67.000000"
+"absmin" "-177.000000 -1201.000000 -65.000000"
+"absmax" "-143.000000 -1167.000000 -7.000000"
+"origin" "-176.000000 -1200.000000 -64.000000"
+"classname" "item_shells"
+"model" "maps/b_shell0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "1.000000"
+"netname" "shells"
+"aflag" "20.000000"
+}
+{ // #63
+"modelindex" "56.000000"
+"absmin" "-433.000000 -113.000000 127.000000"
+"absmax" "-399.000000 -79.000000 185.000000"
+"origin" "-432.000000 -112.000000 128.000000"
+"classname" "item_spikes"
+"model" "maps/b_nail0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "2.000000"
+"netname" "nails"
+"aflag" "25.000000"
+}
+{ // #64
+"modelindex" "67.000000"
+"absmin" "-497.000000 -113.000000 127.000000"
+"absmax" "-463.000000 -79.000000 185.000000"
+"origin" "-496.000000 -112.000000 128.000000"
+"classname" "item_shells"
+"model" "maps/b_shell0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "1.000000"
+"netname" "shells"
+"aflag" "20.000000"
+}
+{ // #65
+"modelindex" "68.000000"
+"absmin" "47.000000 319.000000 191.000000"
+"absmax" "81.000000 353.000000 249.000000"
+"origin" "48.000000 320.000000 192.000000"
+"classname" "item_rockets"
+"model" "maps/b_rock1.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "3.000000"
+"netname" "rockets"
+"spawnflags" "1.000000"
+"aflag" "10.000000"
+}
+{ // #66
+"modelindex" "67.000000"
+"absmin" "351.000000 -209.000000 191.000000"
+"absmax" "385.000000 -175.000000 249.000000"
+"origin" "352.000000 -208.000000 192.000000"
+"classname" "item_shells"
+"model" "maps/b_shell0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "1.000000"
+"netname" "shells"
+"aflag" "20.000000"
+}
+{ // #67
+"modelindex" "67.000000"
+"absmin" "415.000000 -209.000000 191.000000"
+"absmax" "449.000000 -175.000000 249.000000"
+"origin" "416.000000 -208.000000 192.000000"
+"classname" "item_shells"
+"model" "maps/b_shell0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "1.000000"
+"netname" "shells"
+"aflag" "20.000000"
+}
+{ // #68
+"origin" "-384.000000 1088.000000 152.000000"
+"classname" "info_player_start"
+}
+{ // #69
+"origin" "-96.000000 -480.000000 216.000000"
+"angles" "0.000000 180.000000 0.000000"
+"classname" "info_player_deathmatch"
+}
+{ // #70
+"modelindex" "63.000000"
+"absmin" "-529.000000 -529.000000 191.000000"
+"absmax" "-495.000000 -495.000000 249.000000"
+"origin" "-512.000000 -512.000000 192.000000"
+"classname" "weapon_supershotgun"
+"model" "progs/g_shot.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "2.000000"
+"netname" "Double-Barreled Shotgun"
+}
+{ // #71
+"modelindex" "56.000000"
+"absmin" "-49.000000 -337.000000 191.000000"
+"absmax" "-15.000000 -303.000000 249.000000"
+"origin" "-48.000000 -336.000000 192.000000"
+"classname" "item_spikes"
+"model" "maps/b_nail0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "2.000000"
+"netname" "nails"
+"aflag" "25.000000"
+}
+{ // #72
+"modelindex" "56.000000"
+"absmin" "-33.000000 -289.000000 191.000000"
+"absmax" "1.000000 -255.000000 249.000000"
+"origin" "-32.000000 -288.000000 192.000000"
+"classname" "item_spikes"
+"model" "maps/b_nail0.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "ammo_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "2.000000"
+"netname" "nails"
+"aflag" "25.000000"
+}
+{ // #73
+"modelindex" "69.000000"
+"absmin" "15.000000 -945.000000 159.000000"
+"absmax" "49.000000 -911.000000 217.000000"
+"origin" "32.000000 -928.000000 160.000000"
+"classname" "weapon_nailgun"
+"model" "progs/g_nail.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "4.000000"
+"netname" "Nailgun"
+}
+{ // #74
+"origin" "-456.000000 744.000000 408.000000"
+"classname" "info_intermission"
+"spawnflags" "3584.000000"
+"mangle" "20.000000 42.000000 0.000000"
+}
+{ // #75
+"origin" "-584.000000 -536.000000 600.000000"
+"classname" "info_intermission"
+"mangle" "45.000000 78.000000 0.000000"
+}
+{ // #76
+"origin" "-88.000000 -552.000000 696.000000"
+"classname" "info_intermission"
+"mangle" "45.000000 55.000000 0.000000"
+}
+{ // #77
+"origin" "-734.000000 -1480.000000 168.000000"
+"classname" "info_intermission"
+"spawnflags" "3072.000000"
+"mangle" "-10.000000 15.000000 0.000000"
+}
+{ // #78
+"absmin" "-1921.000000 -1921.000000 -1345.000000"
+"absmax" "1921.000000 1921.000000 -1311.000000"
+"solid" "1.000000"
+"classname" "trigger_hurt"
+"mins" "-1920.000000 -1920.000000 -1344.000000"
+"maxs" "1920.000000 1920.000000 -1312.000000"
+"size" "3840.000000 3840.000000 32.000000"
+"touch" "hurt_touch"
+"dmg" "666002.000000"
+}
+{ // #79
+"absmin" "-1921.000000 -1921.000000 -1377.000000"
+"absmax" "1921.000000 1921.000000 -1343.000000"
+"solid" "1.000000"
+"classname" "trigger_hurt"
+"mins" "-1920.000000 -1920.000000 -1376.000000"
+"maxs" "1920.000000 1920.000000 -1344.000000"
+"size" "3840.000000 3840.000000 32.000000"
+"touch" "hurt_touch"
+"dmg" "666002.000000"
+}
+{ // #80
+"absmin" "-1921.000000 -1921.000000 -1409.000000"
+"absmax" "1921.000000 1921.000000 -1375.000000"
+"solid" "1.000000"
+"classname" "trigger_hurt"
+"mins" "-1920.000000 -1920.000000 -1408.000000"
+"maxs" "1920.000000 1920.000000 -1376.000000"
+"size" "3840.000000 3840.000000 32.000000"
+"touch" "hurt_touch"
+"dmg" "666002.000000"
+}
+{ // #81
+"absmin" "-1921.000000 -1921.000000 -1441.000000"
+"absmax" "1921.000000 1921.000000 -1407.000000"
+"solid" "1.000000"
+"classname" "trigger_hurt"
+"mins" "-1920.000000 -1920.000000 -1440.000000"
+"maxs" "1920.000000 1920.000000 -1408.000000"
+"size" "3840.000000 3840.000000 32.000000"
+"touch" "hurt_touch"
+"dmg" "666002.000000"
+}
+{ // #82
+"absmin" "-1921.000000 -1921.000000 -1473.000000"
+"absmax" "1921.000000 1921.000000 -1439.000000"
+"solid" "1.000000"
+"classname" "trigger_hurt"
+"mins" "-1920.000000 -1920.000000 -1472.000000"
+"maxs" "1920.000000 1920.000000 -1440.000000"
+"size" "3840.000000 3840.000000 32.000000"
+"touch" "hurt_touch"
+"dmg" "666002.000000"
+}
+{ // #83
+"absmin" "-1921.000000 -1921.000000 -1505.000000"
+"absmax" "1921.000000 1921.000000 -1471.000000"
+"solid" "1.000000"
+"classname" "trigger_hurt"
+"mins" "-1920.000000 -1920.000000 -1504.000000"
+"maxs" "1920.000000 1920.000000 -1472.000000"
+"size" "3840.000000 3840.000000 32.000000"
+"touch" "hurt_touch"
+"dmg" "666002.000000"
+}
+{ // #84
+"absmin" "-1921.000000 -1921.000000 -1537.000000"
+"absmax" "1921.000000 1921.000000 -1503.000000"
+"solid" "1.000000"
+"classname" "trigger_hurt"
+"mins" "-1920.000000 -1920.000000 -1536.000000"
+"maxs" "1920.000000 1920.000000 -1504.000000"
+"size" "3840.000000 3840.000000 32.000000"
+"touch" "hurt_touch"
+"dmg" "666002.000000"
+}
+{ // #85
+"modelindex" "53.000000"
+"absmin" "-177.000000 -1.000000 191.000000"
+"absmax" "-143.000000 33.000000 249.000000"
+"origin" "-176.000000 -0.000000 192.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #86
+"modelindex" "64.000000"
+"absmin" "-177.000000 -49.000000 191.000000"
+"absmax" "-143.000000 -15.000000 249.000000"
+"origin" "-176.000000 -48.000000 192.000000"
+"classname" "item_health"
+"model" "maps/b_bh10.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"spawnflags" "1.000000"
+"noise" "items/r_item1.wav"
+"healamount" "15.000000"
+}
+{ // #87
+"modelindex" "53.000000"
+"absmin" "367.000000 -529.000000 383.000000"
+"absmax" "401.000000 -495.000000 441.000000"
+"origin" "368.000000 -528.000000 384.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #88
+"modelindex" "53.000000"
+"absmin" "367.000000 47.000000 383.000000"
+"absmax" "401.000000 81.000000 441.000000"
+"origin" "368.000000 48.000000 384.000000"
+"classname" "item_health"
+"model" "maps/b_bh25.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"noise" "items/health1.wav"
+"healamount" "25.000000"
+"healtype" "1.000000"
+}
+{ // #89
+"origin" "-288.000000 -288.000000 24.000000"
+"angles" "0.000000 180.000000 0.000000"
+"classname" "info_player_deathmatch"
+}
+{ // #90
+"modelindex" "69.000000"
+"absmin" "-257.000000 -177.000000 383.000000"
+"absmax" "-223.000000 -143.000000 441.000000"
+"origin" "-240.000000 -160.000000 384.000000"
+"classname" "weapon_nailgun"
+"model" "progs/g_nail.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "weapon_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"weapon" "4.000000"
+"netname" "Nailgun"
+}
+{ // #91
+"modelindex" "62.000000"
+"absmin" "-241.000000 -881.000000 159.000000"
+"absmax" "-207.000000 -847.000000 217.000000"
+"origin" "-224.000000 -864.000000 160.000000"
+"classname" "item_armor1"
+"model" "progs/armor.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "armor_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+}
+{ // #92
+"modelindex" "62.000000"
+"absmin" "-817.000000 -337.000000 287.000000"
+"absmax" "-783.000000 -303.000000 345.000000"
+"origin" "-800.000000 -320.000000 288.000000"
+"classname" "item_armor1"
+"model" "progs/armor.mdl"
+"mins" "-16.000000 -16.000000 0.000000"
+"maxs" "16.000000 16.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "armor_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+}
+{ // #93
+"origin" "96.000000 -640.000000 216.000000"
+"angles" "0.000000 270.000000 0.000000"
+"classname" "info_player_deathmatch"
+}
+{ // #94
+"modelindex" "64.000000"
+"absmin" "223.000000 1183.000000 127.000000"
+"absmax" "257.000000 1217.000000 185.000000"
+"origin" "224.000000 1184.000000 128.000000"
+"classname" "item_health"
+"model" "maps/b_bh10.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"spawnflags" "1.000000"
+"noise" "items/r_item1.wav"
+"healamount" "15.000000"
+}
+{ // #95
+"absmin" "-402.000000 1070.000000 127.000000"
+"absmax" "-366.000000 1106.000000 187.000000"
+"solid" "1.000000"
+"origin" "-384.000000 1088.000000 153.000000"
+"classname" "teledeath"
+"mins" "-17.000000 -17.000000 -25.000000"
+"maxs" "17.000000 17.000000 33.000000"
+"size" "34.000000 34.000000 58.000000"
+"touch" "tdeath_touch"
+"think" "SUB_Remove"
+"nextthink" "1.200000"
+"owner" "1"
+}
+{ // #96
+"classname" "DelayedUse"
+"think" "DelayThink"
+"nextthink" "3.000000"
+"enemy" "1"
+"target" "timers"
+}
+// 97 edicts
