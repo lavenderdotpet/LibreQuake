@@ -1470,8 +1470,8 @@ void() ImpulseCommands =
 #ifndef __QW__ // Cutscene camera is not used in QW
 
 		case LQ_IMPULSE_SPAWNCAM: LQ_SpawnCamera(); break;
-		case LQ_IMPULSE_CAMTIMEDEC: LQ_AppendCameraTime(5); break;
-		case LQ_IMPULSE_CAMTIMEDEC: LQ_AppendCameraTime(-5); break;
+		case LQ_IMPULSE_CAMTIMEINC: LQ_IncreaseCameraTime(); break;
+		case LQ_IMPULSE_CAMTIMEDEC: LQ_DecreaseCameraTime(); break;
 		case LQ_IMPULSE_PLAYCAMERAS: LQ_PlayCameras(); break;
 
 #endif // __QW__

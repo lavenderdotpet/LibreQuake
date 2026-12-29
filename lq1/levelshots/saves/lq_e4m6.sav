@@ -1,0 +1,335 @@
+5
+lq_e4m6_______________kills:__0/__0____
+4097.000000
+100.000000
+0.000000
+25.000000
+0.000000
+0.000000
+0.000000
+1.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0.000000
+0
+lq_e4m6
+1.048978
+m
+mmnmmommommnonmmonqnmmo
+abcdefghijklmnopqrstuvwxyzyxwvutsrqponmlkjihgfedcba
+mmmmmaaaaammmmmaaaaaabcdefgabcdefg
+mamamamamama
+jklmnopqrstuvwxyzyxwvutsrqponmlkj
+nmonqnmomnmomomno
+mmmaaaabcdefgmmmmaaaammmaamm
+mmmaaammmaaammmabcdefaaaammmmabcdefmmmaaaa
+aaaaaaaazzzzzzzz
+mmamammmmammamamaaamammma
+abcdefghijklmnopqrrqponmlkjihgfedcba
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+m
+a
+{
+"self" "1"
+"other" "0"
+"world" "0"
+"time" "1.048978"
+"frametime" "0.006997"
+"force_retouch" "0.000000"
+"mapname" "lq_e4m6"
+"deathmatch" "0.000000"
+"coop" "0.000000"
+"teamplay" "0.000000"
+"serverflags" "0.000000"
+"total_secrets" "0.000000"
+"total_monsters" "0.000000"
+"found_secrets" "0.000000"
+"killed_monsters" "0.000000"
+"parm1" "4097.000000"
+"parm2" "100.000000"
+"parm3" "0.000000"
+"parm4" "25.000000"
+"parm5" "0.000000"
+"parm6" "0.000000"
+"parm7" "0.000000"
+"parm8" "1.000000"
+"parm9" "0.000000"
+"parm10" "0.000000"
+"parm11" "0.000000"
+"parm12" "0.000000"
+"parm13" "0.000000"
+"parm14" "0.000000"
+"parm15" "0.000000"
+"parm16" "0.000000"
+"trace_allsolid" "0.000000"
+"trace_startsolid" "0.000000"
+"trace_fraction" "0.000000"
+"trace_plane_dist" "0.000000"
+"trace_ent" "0"
+"trace_inopen" "0.000000"
+"trace_inwater" "0.000000"
+"msg_entity" "0"
+"movedist" "0.000000"
+"gameover" "0.000000"
+"string_null" ""
+"newmis" "0"
+"activator" "0"
+"damage_attacker" "0"
+"damage_inflictor" "0"
+"framecount" "375.000000"
+"skill" "0.000000"
+"timelimit" "0.000000"
+"fraglimit" "0.000000"
+"enemy_vis" "0.000000"
+"enemy_infront" "0.000000"
+"enemy_range" "0.000000"
+"enemy_yaw" "0.000000"
+"sight_entity" "0"
+"sight_entity_time" "0.000000"
+"cameras_in_world" "0.000000"
+"clients_at_camera" "0.000000"
+"time_between_cameras" "0.000000"
+"multi_ent" "0"
+"multi_damage" "0.000000"
+"lastspawn" "0"
+"bodyqueue_head" "2"
+"modelindex_eyes" "4.000000"
+"modelindex_player" "3.000000"
+"nextmap" ""
+"intermission_running" "0.000000"
+"intermission_exittime" "0.000000"
+"intermission_levels[0].map_name" "maps/lq_e0m7.bsp"
+"intermission_levels[0].cd_track" "2.000000"
+"intermission_levels[0].epilogue_text" "
+As the ethereal essence of your very
+being drifts through time and space,
+you experience relentless calm and
+serene determination. You embrace the
+liminal, formless nature of your
+existence within the amorphous expanse
+between realities.
+
+Suspended between the veils of life
+and death, among the realm of celestial
+dissolution, you wait to be called upon
+again. To regain your corporeal form
+and step into the crucible of fate.
+To finish your task and keep at bay the
+onslaught of cosmic horrors.
+"
+"intermission_levels[0].freeware_text" ""
+"intermission_levels[1].map_name" "maps/lq_e1m7.bsp"
+"intermission_levels[1].cd_track" "2.000000"
+"intermission_levels[1].epilogue_text" "Congratulations! You have beaten Episode 1 of LibreQuake!"
+"intermission_levels[1].freeware_text" "Congratulations! You have beaten Episode 1 of LibreQuake!"
+"intermission_levels[2].map_name" "maps/lq_e2m6.bsp"
+"intermission_levels[2].cd_track" "2.000000"
+"intermission_levels[2].epilogue_text" "Congratulations! You have beaten Episode 2 of LibreQuake!"
+"intermission_levels[2].freeware_text" ""
+"intermission_levels[3].map_name" "maps/lq_e3m6.bsp"
+"intermission_levels[3].cd_track" "2.000000"
+"intermission_levels[3].epilogue_text" "Congratulations! You have beaten Episode 3 of LibreQuake!"
+"intermission_levels[3].freeware_text" ""
+"intermission_levels[4].map_name" "maps/lq_e4m7.bsp"
+"intermission_levels[4].cd_track" "2.000000"
+"intermission_levels[4].epilogue_text" "Congratulations! You have beaten Episode 4 of LibreQuake!"
+"intermission_levels[4].freeware_text" ""
+"s" "0"
+"le1" "0"
+"le2" "0"
+"lightning_end" "0.000000"
+"hknight_type" "0.000000"
+"shub" "0"
+}
+{ // #0
+"modelindex" "1.000000"
+"movetype" "7.000000"
+"solid" "4.000000"
+"classname" "worldspawn"
+"model" "maps/lq_e4m6.bsp"
+"wad" "../../../../texture-wads/lq_dev.wad;../../../../texture-wads/lq_palette.wad;../../../../texture-wads/lq_medieval.wad;../../../../texture-wads/lq_liquidsky.wad;../../../../texture-wads/lq_metal.wad;../../../../texture-wads/lq_mayan.wad;../../../../texture-wads/lq_greek.wad;../../../../texture-wads/lq_flesh.wad"
+"worldtype" "2.000000"
+"light_lev" "50.000000"
+}
+{ // #1
+"modelindex" "3.000000"
+"absmin" "-197.000000 398.000000 75.000000"
+"absmax" "-163.000000 432.000000 133.000000"
+"movetype" "8.000000"
+"solid" "3.000000"
+"origin" "-180.000000 415.000000 100.000000"
+"oldorigin" "0.000000 -160.000000 72.031250"
+"velocity" "0.000000 -0.000000 0.000000"
+"angles" "-0.333252 -53.997803 0.000000"
+"classname" "player"
+"model" "progs/player.mdl"
+"frame" "13.000000"
+"mins" "-16.000000 -16.000000 -24.000000"
+"maxs" "16.000000 16.000000 32.000000"
+"size" "32.000000 32.000000 56.000000"
+"think" "player_stand1"
+"nextthink" "1.200000"
+"health" "100.000000"
+"weapon" "1.000000"
+"weaponmodel" "progs/v_shot.mdl"
+"currentammo" "25.000000"
+"ammo_shells" "25.000000"
+"items" "4353.000000"
+"takedamage" "2.000000"
+"view_ofs" "0.000000 0.000000 22.000000"
+"v_angle" "0.999756 -53.997803 0.000000"
+"netname" "lavender.pet"
+"flags" "4616.000000"
+"colormap" "1.000000"
+"team" "11.000000"
+"max_health" "100.000000"
+"watertype" "-1.000000"
+"th_pain" "player_pain"
+"th_die" "PlayerDie"
+"walkframe" "2.000000"
+"attack_finished" "1.000000"
+"jump_flag" "-91.217781"
+"air_finished" "13.000000"
+"dmg" "2.000000"
+}
+{ // #2
+"classname" "bodyqueue"
+"owner" "3"
+}
+{ // #3
+"classname" "bodyqueue"
+"owner" "4"
+}
+{ // #4
+"classname" "bodyqueue"
+"owner" "5"
+}
+{ // #5
+"classname" "bodyqueue"
+"owner" "2"
+}
+{ // #6
+"absmin" "-33.000000 287.000000 31.000000"
+"absmax" "33.000000 305.000000 113.000000"
+"solid" "1.000000"
+"classname" "trigger_changelevel"
+"mins" "-32.000000 288.000000 32.000000"
+"maxs" "32.000000 304.000000 112.000000"
+"size" "64.000000 16.000000 80.000000"
+"touch" "changelevel_touch"
+"netname" "changelevel"
+"spawnflags" "1.000000"
+"map" "lq_e4m7"
+"killstring" " tried to escape"
+}
+{ // #7
+"origin" "0.000000 -160.000000 96.000000"
+"angles" "0.000000 90.000000 0.000000"
+"classname" "info_player_deathmatch"
+}
+{ // #8
+"origin" "0.000000 -160.000000 88.000000"
+"angles" "0.000000 90.000000 0.000000"
+"classname" "info_player_start2"
+}
+{ // #9
+"origin" "0.000000 -160.000000 80.000000"
+"angles" "0.000000 90.000000 0.000000"
+"classname" "info_player_start"
+}
+{ // #10
+"origin" "0.000000 -160.000000 104.000000"
+"angles" "0.000000 90.000000 0.000000"
+"classname" "info_player_coop"
+}
+{ // #11
+"modelindex" "29.000000"
+"absmin" "-17.000000 -177.000000 47.000000"
+"absmax" "17.000000 -143.000000 105.000000"
+"origin" "-16.000000 -176.000000 48.000000"
+"classname" "item_health"
+"model" "maps/b_bh100.bsp"
+"maxs" "32.000000 32.000000 56.000000"
+"size" "32.000000 32.000000 56.000000"
+"touch" "health_touch"
+"think" "PlaceItem"
+"nextthink" "1.200000"
+"spawnflags" "2050.000000"
+"noise" "items/r_item2.wav"
+"healamount" "100.000000"
+"healtype" "2.000000"
+}
+{ // #12
+"origin" "0.000000 -224.000000 48.000000"
+"classname" "info_intermission"
+"mangle" "0.000000 -90.000000 0.000000"
+}
+{ // #13
+"absmin" "-18.000000 -178.000000 55.000000"
+"absmax" "18.000000 -142.000000 115.000000"
+"solid" "1.000000"
+"origin" "0.000000 -160.000000 81.000000"
+"classname" "teledeath"
+"mins" "-17.000000 -17.000000 -25.000000"
+"maxs" "17.000000 17.000000 33.000000"
+"size" "34.000000 34.000000 58.000000"
+"touch" "tdeath_touch"
+"think" "SUB_Remove"
+"nextthink" "1.200000"
+"owner" "1"
+}
+// 14 edicts

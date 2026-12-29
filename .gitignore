@@ -14,12 +14,16 @@ __pycache__/
 docs/lqlogos/logomockup-wip2.ora
 docs/lqlogos/logomockup-wip2.xcf
 lq1/maps/.bmodelbspbak.7z
+lq1/levelshots/*.png
+lq1/levelshots/*.jpg
 lq1/config.cfg
 */progs.dat
 */qwprogs.dat
 lq1/gfx/pop.png
 lq-pl.png
 lq-pl.xcf
+history.txt
+addons.url.dat
 .directory
 .nomedia
 *-crash.txt
@@ -37,8 +41,9 @@ lq-pl.xcf
 *.png~
 *.ora~
 *.kra~
-*.texinfo.json
+*.json
 *.cfg
+*.pak
 *.kate-swp
 *autosave.kra
 *-compile.map
