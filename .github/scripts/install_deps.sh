@@ -14,6 +14,7 @@ repo_root=$(pwd)
 # Install everything in /usr/local/bin to avoid path issues
 cd /usr/local/bin
 
+
 # Install FTEQCC
 wget -O fteqcc.zip "$FTEQCC_URL"
 unzip fteqcc.zip
@@ -24,11 +25,11 @@ wget -O ericw-tools.zip "$ERICW_TOOL_URL"
 unzip ericw-tools.zip
 
 # Install QPAKMAN
-wget -O lqpakman-main.tar.gz "$QPAKMAN_URL"
-tar --strip-components 1 -xf lqpakman-main.tar.gz
+wget -O qpakman.tar.gz "$QPAKMAN_URL"
+tar --strip-components 1 -xf qpakman.tar.gz
 cmake .
 make
-ln -s lpakman qpakman
+ln -s lqpakman qpakman
 
 # Done
 cd "$repo_root"
