@@ -3,6 +3,7 @@ HEIGHT=1200
 EXTENSION=png
 
 mkdir -p ./output
+echo "applying overlay to levelshots" && echo ""
 
 ls | grep \.$EXTENSION | while read LINE
 do

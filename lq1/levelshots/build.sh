@@ -1,6 +1,6 @@
 EXTENSION=jpg
 
-./script/make-levelshots.sh && ./script/apply-overlay.sh && cd output/ && ../script/compress.sh
+cd saves && ../scripts/run-save-to-level-cfg-on-folder.sh && cd .. && ./scripts/make-render-config.sh && ./scripts/make-levelshots.sh && ./scripts/apply-overlay.sh && cd output/ && ../scripts/compress.sh
 
 ls | grep \.$EXTENSION | while read LINE
 do
@@ -9,5 +9,5 @@ done
 
 cd ../
 
-./script/clean-up.sh
+./scripts/clean-up.sh
 

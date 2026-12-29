@@ -1,6 +1,7 @@
 EXTENSION=png
 
 mkdir -p ./output
+echo "cleaning up files"
 
 ls | grep \.$EXTENSION | while read LINE
 do
@@ -8,6 +9,8 @@ do
 done
 
 rm -r output/
+
+rm render-levelshots.cfg
 
 cd ../
 
