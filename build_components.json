@@ -7,8 +7,17 @@
         "files_unpacked": [
             ["README.md", "docs/README.md"],
             "docs/README-IMPORTANT-LICENCE-INFO",
-            "docs/COPYING",
-            "docs/CREDITS",
+            "docs/librequake-docs/audio.md",
+            "docs/librequake-docs/contributors.md",
+            "docs/librequake-docs/copying",
+            "docs/librequake-docs/gfx.md",
+            "docs/librequake-docs/index.md",
+            "docs/librequake-docs/maps.md",
+            "docs/librequake-docs/models.md",
+            "docs/librequake-docs/wads.md",
+            "docs/blasphemer-docs/COPYING.md",
+            "docs/blasphemer-docs/CREDITS.md",
+            "docs/blasphemer-docs/README.adoc",
             "docs/freedoom-docs/COPYING.adoc",
             "docs/freedoom-docs/CREDITS",
             "docs/freedoom-docs/README.adoc",
@@ -16,17 +25,24 @@
             "docs/misc-docs/LibreProgsDeluxe.md",
             "docs/misc-docs/pop.lmp.md",
             "docs/deathmatch-setup-guide.txt",
+            "docs/branding/boxrotate.webp",
+            "docs/branding/button.png",
+            "docs/branding/header.png",
             "docs/branding/icon.ico",
             "docs/branding/icon.svg",
             "docs/branding/icon.pixel.ico",
-            "docs/branding/header.png",
-            "docs/branding/button.png",
-            "docs/branding/steam/capsule-tall.png",
+            "docs/branding/title-font-template.gif",
             "docs/branding/steam/capsule-wide.png",
             "docs/branding/steam/hero.png",
-            "docs/branding/steam/icon.pixel.png",
             "docs/branding/steam/icon.png",
-            "docs/branding/steam/logo.png"
+            "docs/branding/steam/icon.pixel.png",
+            "docs/branding/steam/logo.png",
+            "docs/branding/src/bitfont-template.xcf",
+            "docs/branding/src/capsule-tall.xcf",
+            "docs/branding/src/capsule-wide.xcf",
+            "docs/branding/src/highres-raster.xcf",
+            "docs/branding/src/logo-pixel-style.xcf",
+            "docs/branding/src/logo.ico.xcf"
         ]
     },
     "root": {
@@ -39,7 +55,7 @@
             "demo3.dem"
 
         ],
-        "files_pak1": [],
+        "files_pak1": [],build: replace qpakman with lqpakman
         "files_unpacked": [
             "levelshots/start_e0.jpg",
             "levelshots/lq_start.jpg",
