@@ -19,7 +19,9 @@
 
 #ifdef __LIBREQUAKE__
 
-#define LQ_MAXCAMERAS   3
+#define LQ_MAX_CAMERAS              3
+#define LQ_CAMERA_TIME_INCREMENT    5
+#define LQ_CAMERA_TIME_DEFAULT      5
 
 float cameras_in_world;
 float clients_at_camera;
@@ -39,7 +41,7 @@ void() LQ_SpawnCamera =
         return;
     }
 
-    if (cameras_in_world >= LQ_MAXCAMERAS) {
+    if (cameras_in_world >= LQ_MAX_CAMERAS) {
         bprint(PRINT_HIGH, LOC_LQ_CAMERAS_MAX);
         bprint(PRINT_HIGH, "\n");
         return;
@@ -63,7 +65,7 @@ void() LQ_SpawnCamera =
     cameras_in_world++;
 
     bprint(PRINT_HIGH, LOC_LQ_CAMERA_SPAWN_A);
-    bprint(PRINT_HIGH, ftos(LQ_MAXCAMERAS - cameras_in_world));
+    bprint(PRINT_HIGH, ftos(LQ_MAX_CAMERAS - cameras_in_world));
     bprint(PRINT_HIGH, LOC_LQ_CAMERA_SPAWN_B);
     bprint(PRINT_HIGH, "\n");
 };
@@ -74,7 +76,7 @@ LQ_AppendCameraTime
 
 ============
 */
-void(float time_addition) LQ_AppendCameraTime = 
+void() LQ_IncreaseCameraTime = 
 {
     if (!cvar("developer")) {
         bprint(PRINT_HIGH, LOC_LQ_ISDEVELOPER);
@@ -82,9 +84,34 @@ void(float time_addition) LQ_AppendCameraTime =
         return;
     }
 
-    time_between_cameras += time_addition;
+    if (!time_between_cameras)
+        time_between_cameras = LQ_CAMERA_TIME_DEFAULT;
 
-    if (time_between_cameras <= 0)
+    if (time_between_cameras <= 1)
+        time_between_cameras = LQ_CAMERA_TIME_INCREMENT;
+    else
+        time_between_cameras += LQ_CAMERA_TIME_INCREMENT;
+
+    bprint(PRINT_HIGH, LOC_LQ_CAMERA_TIME_A);
+    bprint(PRINT_HIGH, ftos(time_between_cameras));
+    bprint(PRINT_HIGH, LOC_LQ_CAMERA_TIME_B);
+    bprint(PRINT_HIGH, "\n");
+};
+
+void() LQ_DecreaseCameraTime = 
+{
+    if (!cvar("developer")) {
+        bprint(PRINT_HIGH, LOC_LQ_ISDEVELOPER);
+        bprint(PRINT_HIGH, "\n");
+        return;
+    }
+
+    if (!time_between_cameras)
+        time_between_cameras = LQ_CAMERA_TIME_DEFAULT;
+
+    time_between_cameras -= LQ_CAMERA_TIME_INCREMENT;
+
+    if (time_between_cameras < 1)
         time_between_cameras = 1;
 
     bprint(PRINT_HIGH, LOC_LQ_CAMERA_TIME_A);
@@ -171,7 +198,7 @@ void() LQ_PlayCameras =
 
     // Default time to 1 second
     if (!time_between_cameras)
-        time_between_cameras = 1;
+        time_between_cameras = LQ_CAMERA_TIME_DEFAULT;
 
     // Tell the engine to turn on intermission 3
     WriteByte (MSG_ALL, SVC_CUTSCENE);
