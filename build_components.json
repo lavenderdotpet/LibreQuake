@@ -53,9 +53,8 @@
             "demo1.dem",
             "demo2.dem",
             "demo3.dem"
-
         ],
-        "files_pak1": [],build: replace qpakman with lqpakman
+        "files_pak1": [],
         "files_unpacked": [
             "levelshots/start_e0.jpg",
             "levelshots/lq_start.jpg",
