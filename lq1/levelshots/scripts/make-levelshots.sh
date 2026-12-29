@@ -1,4 +1,4 @@
-cd script/
+cd scripts/
 
 echo 5041434b0c00000000000000 > pak0.pak
 

@@ -172,7 +172,7 @@ def compile_bsp():
 
 def compile_ls():
     os.chdir('./lq1/levelshots')
-    runpy.run_path('./script/run-bash.py', run_name="__build__")
+    runpy.run_path('./scripts/run-bash.py', run_name="__build__")
     os.chdir('../../')
 
 
