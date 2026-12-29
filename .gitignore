@@ -22,6 +22,8 @@ lq1/config.cfg
 lq1/gfx/pop.png
 lq-pl.png
 lq-pl.xcf
+history.txt
+addons.url.dat
 .directory
 .nomedia
 *-crash.txt
@@ -39,8 +41,9 @@ lq-pl.xcf
 *.png~
 *.ora~
 *.kra~
-*.texinfo.json
+*.json
 *.cfg
+*.pak
 *.kate-swp
 *autosave.kra
 *-compile.map
