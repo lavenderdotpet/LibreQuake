@@ -81,10 +81,8 @@
   </keywords>
   <provides>
     <id>io.github.andrei-drexler.ironwail</id>
-    <id>io.github.cyanbun96.qrustyquake</id>
     <binary>ironwail</binary>
     <binary>fteqw</binary>
-    <binary>qrustyquake</binary>
   </provides>
   <supports>
     <control>gamepad</control>
@@ -101,6 +99,8 @@
     <content_attribute id="social-chat">intense</content_attribute>
   </content_rating>
   <releases>
+    <release version="v0.10-beta" date="2026-12-30">
+      <url type="details">https://github.com/lavenderdotpet/LibreQuake/releases/tag/v0.10-beta</url>
     <release version="v0.09-beta" date="2025-11-05">
       <url type="details">https://github.com/lavenderdotpet/LibreQuake/releases/tag/v0.09-beta</url>
     </release>
