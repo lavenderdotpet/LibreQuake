@@ -66,6 +66,7 @@ addons.url.dat
 
 
 #↓included files↓
+!lq1/levelshots/saves/*.sav
 !lq1/default*.cfg
 !lq1/dev.cfg
 !lq1/style_*.cfg
