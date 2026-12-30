@@ -4500,7 +4500,7 @@
 {
 "classname" "func_door"
 "angle" "-2"
-"lip" "1"
+"lip" "-1"
 "targetname" "room3_trp2"
 "wait" "-1"
 "spawnflags" "5"
@@ -4520,7 +4520,7 @@
 {
 "classname" "func_door"
 "angle" "-2"
-"lip" "1"
+"lip" "-1"
 "targetname" "room3_trp2"
 "wait" "-1"
 "spawnflags" "5"
