@@ -1,4 +1,4 @@
-echo alias wait-multi '"wait;wait"' > render-levelshots.cfg
+echo alias wait-multi '"wait;wait;wait;wait"' > render-levelshots.cfg
 echo vid_unlock >> render-levelshots.cfg
 echo cl_screenshotname levelshots/%map% >> render-levelshots.cfg
 echo crosshair 0 >> render-levelshots.cfg
@@ -19,7 +19,7 @@ echo vid_borderless 0 >> render-levelshots.cfg
 echo vid_desktopfullscreen 0 >> render-levelshots.cfg
 echo vid_width 1600 >> render-levelshots.cfg
 echo vid_height 1200 >> render-levelshots.cfg
-echo vid_refreshrate 60 >> render-levelshots.cfg
+echo vid_refreshrate 120 >> render-levelshots.cfg
 echo vid_restart >> render-levelshots.cfg
 
 cat ./output/levels.txt >> render-levelshots.cfg
